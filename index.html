@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>عقول إبداعية المحدودة | Creative Minds Co. Ltd.</title>
+<meta name="description" content="عقول إبداعية المحدودة - نبني المستقبل برؤية استثنائية. شركة سعودية متخصصة في التطوير العقاري والمقاولات العامة وإدارة المشاريع." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<style>
+  :root {
+    --primary: #1B3D7A;
+    --primary-dark: #0F2552;
+    --primary-light: #2A5BAE;
+    --accent: #4A78C7;
+    --bg-light: #F4F7FB;
+    --bg-soft: #EAF0F9;
+    --text-dark: #1A2332;
+    --text-muted: #5A6478;
+    --white: #ffffff;
+    --border: #E2E8F0;
+    --shadow-sm: 0 2px 8px rgba(27, 61, 122, 0.06);
+    --shadow-md: 0 8px 24px rgba(27, 61, 122, 0.08);
+    --shadow-lg: 0 16px 40px rgba(27, 61, 122, 0.12);
+    --radius: 12px;
+    --radius-lg: 20px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Cairo', sans-serif;
+    color: var(--text-dark);
+    background: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+  body.lang-en { direction: ltr; font-family: 'Inter', sans-serif; }
+  body.lang-en [data-ar] { display: none !important; }
+  body:not(.lang-en) [data-en] { display: none !important; }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  a { text-decoration: none; color: inherit; }
+  img { max-width: 100%; display: block; }
+
+  /* ===================== NAVIGATION ===================== */
+  .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+  }
+  .nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .nav-logo img {
+    height: 52px;
+    width: auto;
+  }
+  .nav-logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+  }
+  .nav-logo-text strong {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .nav-logo-text span {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-dark);
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--primary); }
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .lang-switch {
+    background: var(--bg-light);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: inherit;
+  }
+  .lang-switch:hover { background: var(--bg-soft); }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 28px;
+    border-radius: var(--radius);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s;
+    border: none;
+    font-family: inherit;
+    text-align: center;
+  }
+  .btn-primary {
+    background: var(--primary);
+    color: var(--white);
+  }
+  .btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .btn-outline {
+    background: transparent;
+    color: var(--primary);
+    border: 1.5px solid var(--primary);
+  }
+  .btn-outline:hover {
+    background: var(--primary);
+    color: var(--white);
+  }
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: var(--primary);
+    cursor: pointer;
+  }
+
+  /* ===================== HERO ===================== */
+  .hero {
+    position: relative;
+    padding: 80px 0 100px;
+    background: linear-gradient(135deg, #F4F7FB 0%, #EAF0F9 100%);
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    inset-inline-end: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(74, 120, 199, 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+  }
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--white);
+    color: var(--primary);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+  }
+  .hero-tag i { color: var(--accent); }
+  .hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 24px;
+  }
+  .hero h1 .highlight {
+    color: var(--primary);
+    position: relative;
+    display: inline-block;
+  }
+  .hero h1 .highlight::after {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    bottom: 4px;
+    width: 100%;
+    height: 8px;
+    background: rgba(74, 120, 199, 0.2);
+    z-index: -1;
+  }
+  .hero p.lead {
+    font-size: 17px;
+    color: var(--text-muted);
+    margin-bottom: 32px;
+    line-height: 1.8;
+  }
+  .hero-cta {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  .hero-trust {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .trust-item i {
+    color: var(--primary);
+    font-size: 18px;
+  }
+  .trust-item span {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .hero-logo-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 50px 40px;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+  }
+  .hero-logo-card img {
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+  .hero-floating {
+    position: absolute;
+    background: var(--white);
+    padding: 14px 18px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 3;
+  }
+  .hero-floating i {
+    width: 38px;
+    height: 38px;
+    background: var(--bg-soft);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+  }
+  .hero-floating-text strong { font-size: 14px; display: block; }
+  .hero-floating-text span { font-size: 12px; color: var(--text-muted); }
+  .hero-floating-1 { top: 20px; inset-inline-start: -10px; }
+  .hero-floating-2 { bottom: 30px; inset-inline-end: -20px; }
+
+  /* ===================== STATS ===================== */
+  .stats {
+    background: var(--primary);
+    padding: 50px 0;
+    color: var(--white);
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+  }
+  .stat-number {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    color: var(--white);
+  }
+  .stat-label {
+    font-size: 14px;
+    opacity: 0.85;
+  }
+  .stat-divider {
+    width: 1px;
+    background: rgba(255,255,255,0.2);
+  }
+
+  /* ===================== SECTIONS COMMON ===================== */
+  section { padding: 90px 0; }
+  .section-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 60px;
+  }
+  .section-tag {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+    line-height: 1.3;
+  }
+  .section-subtitle {
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.8;
+  }
+
+  /* ===================== ABOUT ===================== */
+  .about { background: var(--white); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .about-image {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    aspect-ratio: 4/5;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-lg);
+  }
+  .about-image::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .about-image i {
+    font-size: 120px;
+    color: rgba(255,255,255,0.9);
+    z-index: 1;
+  }
+  .about-badge {
+    position: absolute;
+    bottom: 24px;
+    inset-inline-start: 24px;
+    background: var(--white);
+    padding: 16px 20px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .about-badge .badge-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--bg-soft);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+  .about-badge .badge-text strong { font-size: 16px; color: var(--primary); display: block; }
+  .about-badge .badge-text span { font-size: 12px; color: var(--text-muted); }
+
+  .about-content h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.3;
+  }
+  .about-content > p {
+    color: var(--text-muted);
+    font-size: 16px;
+    margin-bottom: 24px;
+    line-height: 1.9;
+  }
+  .about-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 28px;
+  }
+  .about-feature {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .about-feature i {
+    color: var(--primary);
+    background: var(--bg-soft);
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .about-feature h4 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+  .about-feature p { font-size: 13px; color: var(--text-muted); margin: 0; }
+
+  /* ===================== SERVICES ===================== */
+  .services { background: var(--bg-light); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .service-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 36px 30px;
+    border: 1px solid var(--border);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--primary);
+    transform: scaleX(0);
+    transform-origin: inset-inline-start;
+    transition: transform 0.3s;
+  }
+  .service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent);
+  }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-icon {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: var(--white);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    margin-bottom: 24px;
+  }
+  .service-number {
+    position: absolute;
+    top: 24px;
+    inset-inline-end: 24px;
+    font-size: 60px;
+    font-weight: 800;
+    color: var(--bg-soft);
+    line-height: 1;
+  }
+  .service-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .service-card p {
+    color: var(--text-muted);
+    font-size: 14.5px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+  .service-link {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: gap 0.2s;
+  }
+  body.lang-en .service-link i { transform: rotate(180deg); }
+  .service-card:hover .service-link { gap: 10px; }
+
+  /* ===================== WHY US ===================== */
+  .why-us { background: var(--white); }
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .why-card {
+    text-align: center;
+    padding: 40px 28px;
+    border-radius: var(--radius-lg);
+    background: var(--bg-light);
+    transition: all 0.3s;
+  }
+  .why-card:hover {
+    background: var(--primary);
+    color: var(--white);
+    transform: translateY(-6px);
+  }
+  .why-card:hover h3, .why-card:hover p { color: var(--white); }
+  .why-card:hover .why-icon { background: rgba(255,255,255,0.15); color: var(--white); }
+  .why-icon {
+    width: 72px;
+    height: 72px;
+    background: var(--white);
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 20px;
+    transition: all 0.3s;
+  }
+  .why-card h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    transition: color 0.3s;
+  }
+  .why-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.8;
+    transition: color 0.3s;
+  }
+
+  /* ===================== CONTACT / CTA ===================== */
+  .contact { background: var(--bg-light); }
+  .contact-wrapper {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    box-shadow: var(--shadow-lg);
+  }
+  .contact-info {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: var(--white);
+    padding: 50px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .contact-info::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    inset-inline-end: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  .contact-info h3 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    position: relative;
+  }
+  .contact-info > p {
+    opacity: 0.9;
+    margin-bottom: 36px;
+    line-height: 1.8;
+    font-size: 15px;
+    position: relative;
+  }
+  .contact-list {
+    list-style: none;
+    position: relative;
+  }
+  .contact-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  .contact-list i {
+    width: 42px;
+    height: 42px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .contact-list strong {
+    display: block;
+    font-size: 13px;
+    opacity: 0.8;
+    margin-bottom: 4px;
+    font-weight: 500;
+  }
+  .contact-list span {
+    font-size: 15px;
+    font-weight: 600;
+    direction: ltr;
+    display: inline-block;
+  }
+  .contact-list a { color: var(--white); }
+  .contact-list a:hover { text-decoration: underline; }
+
+  .contact-form {
+    padding: 50px 40px;
+  }
+  .contact-form h3 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--primary);
+  }
+  .contact-form > p {
+    color: var(--text-muted);
+    margin-bottom: 28px;
+    font-size: 15px;
+  }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .form-group { margin-bottom: 16px; }
+  .form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--text-dark);
+    background: var(--white);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(27, 61, 122, 0.1);
+  }
+  .form-group textarea { resize: vertical; min-height: 110px; }
+  .form-submit {
+    width: 100%;
+    padding: 14px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: inherit;
+    margin-top: 8px;
+  }
+  .form-submit:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+  }
+  .form-success {
+    display: none;
+    padding: 14px;
+    background: #E8F5E9;
+    color: #2E7D32;
+    border-radius: var(--radius);
+    margin-top: 12px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .form-success.show { display: block; }
+
+  /* ===================== FOOTER ===================== */
+  footer {
+    background: var(--primary-dark);
+    color: rgba(255,255,255,0.85);
+    padding: 60px 0 24px;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  .footer-brand img {
+    height: 64px;
+    width: auto;
+    background: var(--white);
+    padding: 10px;
+    border-radius: var(--radius);
+    margin-bottom: 18px;
+  }
+  .footer-brand p {
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: 0.85;
+    margin-bottom: 20px;
+  }
+  .footer-social {
+    display: flex;
+    gap: 10px;
+  }
+  .footer-social a {
+    width: 38px;
+    height: 38px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    transition: all 0.2s;
+  }
+  .footer-social a:hover {
+    background: var(--white);
+    color: var(--primary);
+  }
+  .footer-col h4 {
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 10px; }
+  .footer-col a {
+    color: rgba(255,255,255,0.75);
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+  .footer-col a:hover { color: var(--white); }
+  .footer-col li i {
+    margin-inline-end: 8px;
+    color: var(--accent);
+    width: 16px;
+  }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 24px;
+    text-align: center;
+    font-size: 13px;
+    opacity: 0.7;
+  }
+
+  /* ===================== WHATSAPP FLOAT ===================== */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    inset-inline-end: 24px;
+    width: 58px;
+    height: 58px;
+    background: #25D366;
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+    z-index: 99;
+    transition: all 0.2s;
+    animation: pulse 2s infinite;
+  }
+  .whatsapp-float:hover {
+    transform: scale(1.1);
+    color: var(--white);
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4); }
+    50% { box-shadow: 0 8px 24px rgba(37, 211, 102, 0.7), 0 0 0 12px rgba(37, 211, 102, 0.1); }
+  }
+
+  /* ===================== RESPONSIVE ===================== */
+  @media (max-width: 968px) {
+    .hero h1 { font-size: 36px; }
+    .hero-grid,
+    .about-grid,
+    .contact-wrapper { grid-template-columns: 1fr; gap: 40px; }
+    .services-grid,
+    .why-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .hero-floating { display: none; }
+    .nav-links { display: none; }
+    .menu-toggle { display: block; }
+    .nav-links.show {
+      display: flex;
+      position: absolute;
+      top: 100%;
+      inset-inline-start: 0;
+      width: 100%;
+      background: var(--white);
+      flex-direction: column;
+      padding: 20px;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+    .section-title { font-size: 28px; }
+    section { padding: 60px 0; }
+  }
+  @media (max-width: 600px) {
+    .hero { padding: 50px 0 70px; }
+    .hero h1 { font-size: 30px; }
+    .services-grid,
+    .why-grid,
+    .form-row,
+    .footer-grid,
+    .about-features { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .stat-number { font-size: 32px; }
+    .contact-info, .contact-form { padding: 36px 24px; }
+    .nav-logo-text { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<nav class="navbar">
+  <div class="container nav-content">
+    <a href="#" class="nav-logo">
+      <img src="logo-icon.png" alt="Creative Minds Logo" />
+      <div class="nav-logo-text">
+        <strong data-ar>عقول إبداعية</strong>
+        <strong data-en>Creative Minds</strong>
+        <span data-ar>المحدودة</span>
+        <span data-en>Co. Ltd.</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" data-ar>الرئيسية</a><a href="#home" data-en>Home</a></li>
+      <li><a href="#about" data-ar>من نحن</a><a href="#about" data-en>About</a></li>
+      <li><a href="#services" data-ar>خدماتنا</a><a href="#services" data-en>Services</a></li>
+      <li><a href="#why" data-ar>لماذا نحن</a><a href="#why" data-en>Why Us</a></li>
+      <li><a href="#contact" data-ar>تواصل معنا</a><a href="#contact" data-en>Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="lang-switch" onclick="toggleLang()" id="langBtn">EN</button>
+      <a href="#contact" class="btn btn-primary" style="padding: 10px 20px; font-size: 14px;">
+        <span data-ar>احصل على عرض</span>
+        <span data-en>Get a Quote</span>
+      </a>
+      <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <div class="hero-tag">
+        <i class="fas fa-star"></i>
+        <span data-ar>شركة سعودية رائدة في التطوير العقاري</span>
+        <span data-en>A Leading Saudi Real Estate Developer</span>
+      </div>
+      <h1>
+        <span data-ar>نبني <span class="highlight">المستقبل</span><br />برؤية استثنائية</span>
+        <span data-en>Building the <span class="highlight">Future</span><br />with Exceptional Vision</span>
+      </h1>
+      <p class="lead">
+        <span data-ar>في عقول إبداعية، نحن لا نشيد جدراناً فحسب، بل نصنع بيئات متكاملة تنبض بالحياة. انطلقنا برؤية طموحة تدمج بين أصالة التنفيذ وحداثة التصميم، لنصبح شريكك الموثوق في رحلة التطوير العقاري والمقاولات.</span>
+        <span data-en>At Creative Minds, we don't just build walls — we craft integrated environments that come alive. We launched with an ambitious vision that combines execution authenticity with modern design, to become your trusted partner in the real estate development and construction journey.</span>
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">
+          <span data-ar>ابدأ مشروعك</span>
+          <span data-en>Start Your Project</span>
+          <i class="fas fa-arrow-left"></i>
+        </a>
+        <a href="#services" class="btn btn-outline">
+          <span data-ar>خدماتنا</span>
+          <span data-en>Our Services</span>
+        </a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item">
+          <i class="fas fa-check-circle"></i>
+          <span data-ar>متوافق مع رؤية 2030</span>
+          <span data-en>Aligned with Vision 2030</span>
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-shield-halved"></i>
+          <span data-ar>جودة معتمدة</span>
+          <span data-en>Certified Quality</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-floating hero-floating-1">
+        <i class="fas fa-building"></i>
+        <div class="hero-floating-text">
+          <strong data-ar>مشاريع متكاملة</strong>
+          <strong data-en>Integrated Projects</strong>
+          <span data-ar>سكنية وتجارية</span>
+          <span data-en>Residential & Commercial</span>
+        </div>
+      </div>
+      <div class="hero-logo-card">
+        <img src="logo-cropped.jpg" alt="عقول إبداعية المحدودة - Creative Minds Co. Ltd." />
+      </div>
+      <div class="hero-floating hero-floating-2">
+        <i class="fas fa-award"></i>
+        <div class="hero-floating-text">
+          <strong data-ar>إبداع ودقة</strong>
+          <strong data-en>Creativity & Precision</strong>
+          <span data-ar>في كل تفصيل</span>
+          <span data-en>In Every Detail</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STATS ========== -->
+<section class="stats" style="padding: 50px 0;">
+  <div class="container">
+    <div class="stats-grid">
+      <div>
+        <div class="stat-number">+50</div>
+        <div class="stat-label" data-ar>مشروع منجز</div>
+        <div class="stat-label" data-en>Completed Projects</div>
+      </div>
+      <div>
+        <div class="stat-number">+10</div>
+        <div class="stat-label" data-ar>سنوات خبرة</div>
+        <div class="stat-label" data-en>Years of Experience</div>
+      </div>
+      <div>
+        <div class="stat-number">+200</div>
+        <div class="stat-label" data-ar>عميل سعيد</div>
+        <div class="stat-label" data-en>Happy Clients</div>
+      </div>
+      <div>
+        <div class="stat-number">100%</div>
+        <div class="stat-label" data-ar>التزام بالجودة</div>
+        <div class="stat-label" data-en>Quality Commitment</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image">
+        <i class="fas fa-city"></i>
+        <div class="about-badge">
+          <div class="badge-icon"><i class="fas fa-medal"></i></div>
+          <div class="badge-text">
+            <strong data-ar>رؤية 2030</strong>
+            <strong data-en>Vision 2030</strong>
+            <span data-ar>شريك في التحول</span>
+            <span data-en>Transformation Partner</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag" data-ar>من نحن</span>
+        <span class="section-tag" data-en>About Us</span>
+        <h2>
+          <span data-ar>شركة سعودية برؤية إبداعية وتنفيذ احترافي</span>
+          <span data-en>A Saudi Company with Creative Vision and Professional Execution</span>
+        </h2>
+        <p>
+          <span data-ar>عقول إبداعية المحدودة شركة سعودية متخصصة في التطوير العقاري والمقاولات العامة. نسعى لخلق قيمة مستدامة من خلال مشاريع تجمع بين الأصالة والحداثة، وتلبي تطلعات عملائنا بأعلى معايير الجودة.</span>
+          <span data-en>Creative Minds Co. Ltd. is a Saudi company specialized in real estate development and general contracting. We strive to create sustainable value through projects that combine authenticity and modernity, meeting our clients' aspirations with the highest quality standards.</span>
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <i class="fas fa-bullseye"></i>
+            <div>
+              <h4 data-ar>رؤيتنا</h4>
+              <h4 data-en>Our Vision</h4>
+              <p data-ar>أن نكون الخيار الأول في التطوير العقاري بالمملكة.</p>
+              <p data-en>To be the first choice in real estate development in the Kingdom.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-flag"></i>
+            <div>
+              <h4 data-ar>رسالتنا</h4>
+              <h4 data-en>Our Mission</h4>
+              <p data-ar>تقديم حلول إنشائية مبتكرة تتجاوز توقعات عملائنا.</p>
+              <p data-en>Delivering innovative construction solutions exceeding clients' expectations.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-gem"></i>
+            <div>
+              <h4 data-ar>قيمنا</h4>
+              <h4 data-en>Our Values</h4>
+              <p data-ar>الإبداع، الجودة، الالتزام، والشفافية في كل مشروع.</p>
+              <p data-en>Creativity, quality, commitment, and transparency in every project.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <i class="fas fa-handshake"></i>
+            <div>
+              <h4 data-ar>التزامنا</h4>
+              <h4 data-en>Our Commitment</h4>
+              <p data-ar>شراكات طويلة الأمد مبنية على الثقة والاحترافية.</p>
+              <p data-en>Long-term partnerships built on trust and professionalism.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-ar>خدماتنا الرائدة</span>
+      <span class="section-tag" data-en>Our Leading Services</span>
+      <h2 class="section-title">
+        <span data-ar>حلول متكاملة من التأسيس حتى التسليم</span>
+        <span data-en>Integrated Solutions from Foundation to Delivery</span>
+      </h2>
+      <p class="section-subtitle">
+        <span data-ar>نقدم باقة متكاملة من الخدمات التي تغطي جميع مراحل المشاريع العقارية والإنشائية بأعلى مستويات الجودة والاحترافية.</span>
+        <span data-en>We offer a comprehensive package of services covering all stages of real estate and construction projects at the highest levels of quality and professionalism.</span>
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-number">01</div>
+        <div class="service-icon"><i class="fas fa-city"></i></div>
+        <h3 data-ar>التطوير العقاري</h3>
+        <h3 data-en>Real Estate Development</h3>
+        <p data-ar>بناء وتطوير مجمعات سكنية وتجارية تتواكب مع رؤية المملكة 2030، بتصاميم عصرية ومرافق متكاملة تلبي احتياجات السوق السعودي.</p>
+        <p data-en>Building and developing residential and commercial complexes aligned with Saudi Vision 2030, with modern designs and integrated facilities that meet the needs of the Saudi market.</p>
+        <a href="#contact" class="service-link">
+          <span data-ar>اطلب استشارة</span>
+          <span data-en>Request a Consultation</span>
+          <i class="fas fa-arrow-left"></i>
+        </a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">02</div>
+        <div class="service-icon"><i class="fas fa-helmet-safety"></i></div>
+        <h3 data-ar>المقاولات العامة</h3>
+        <h3 data-en>General Contracting</h3>
+        <p data-ar>تنفيذ المشاريع الإنشائية بمختلف أحجامها من التأسيس حتى التسليم النهائي، مع دمج تقنيات البناء الحديثة لضمان الجودة والكفاءة.</p>
+        <p data-en>Executing construction projects of all sizes from foundation to final delivery, integrating modern construction technologies to ensure quality and efficiency.</p>
+        <a href="#contact" class="service-link">
+          <span data-ar>اطلب استشارة</span>
+          <span data-en>Request a Consultation</span>
+          <i class="fas fa-arrow-left"></i>
+        </a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-number">03</div>
+        <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
+        <h3 data-ar>إدارة المشاريع</h3>
+        <h3 data-en>Project Management</h3>
+        <p data-ar>الإشراف الهندسي الدقيق لضمان سير العمل وفق المخططات والميزانيات المعتمدة، مع متابعة شاملة لكل التفاصيل من البداية حتى الإنجاز.</p>
+        <p data-en>Precise engineering supervision to ensure work progresses according to approved plans and budgets, with comprehensive follow-up of every detail from start to completion.</p>
+        <a href="#contact" class="service-link">
+          <span data-ar>اطلب استشارة</span>
+          <span data-en>Request a Consultation</span>
+          <i class="fas fa-arrow-left"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY US ========== -->
+<section class="why-us" id="why">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-ar>لماذا نحن</span>
+      <span class="section-tag" data-en>Why Choose Us</span>
+      <h2 class="section-title">
+        <span data-ar>ما يميّز عقول إبداعية</span>
+        <span data-en>What Sets Creative Minds Apart</span>
+      </h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-lightbulb"></i></div>
+        <h3 data-ar>إبداع في التصميم</h3>
+        <h3 data-en>Creative Design</h3>
+        <p data-ar>تصاميم عصرية ومبتكرة تجمع بين الجمال والوظيفية، تواكب أحدث الاتجاهات المعمارية العالمية.</p>
+        <p data-en>Modern and innovative designs that combine beauty and functionality, keeping pace with the latest global architectural trends.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-clock"></i></div>
+        <h3 data-ar>التزام بالمواعيد</h3>
+        <h3 data-en>Timely Delivery</h3>
+        <p data-ar>نلتزم بتسليم المشاريع في المواعيد المحددة دون أي تأخير، مع الحفاظ على أعلى معايير الجودة.</p>
+        <p data-en>We commit to delivering projects on schedule without delay, while maintaining the highest quality standards.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-users-gear"></i></div>
+        <h3 data-ar>فريق محترف</h3>
+        <h3 data-en>Professional Team</h3>
+        <p data-ar>كادر هندسي وإداري متخصص بخبرات واسعة في مجال التطوير العقاري والمقاولات.</p>
+        <p data-en>A specialized engineering and administrative team with extensive experience in real estate development and contracting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-ar>تواصل معنا</span>
+      <span class="section-tag" data-en>Contact Us</span>
+      <h2 class="section-title">
+        <span data-ar>لنبني مشروعك القادم معاً</span>
+        <span data-en>Let's Build Your Next Project Together</span>
+      </h2>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <h3 data-ar>معلومات التواصل</h3>
+        <h3 data-en>Contact Information</h3>
+        <p data-ar>فريقنا جاهز للإجابة على استفساراتك وتقديم الاستشارة المناسبة لمشروعك.</p>
+        <p data-en>Our team is ready to answer your inquiries and provide the right consultation for your project.</p>
+
+        <ul class="contact-list">
+          <li>
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong data-ar>رقم الجوال</strong>
+              <strong data-en>Phone</strong>
+              <a href="tel:+966566662693"><span>+966 56 666 2693</span></a>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong data-ar>البريد الإلكتروني</strong>
+              <strong data-en>Email</strong>
+              <a href="mailto:creative.minds.ksa030@gmail.com"><span style="font-size: 13px;">creative.minds.ksa030@gmail.com</span></a>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-location-dot"></i>
+            <div>
+              <strong data-ar>العنوان</strong>
+              <strong data-en>Address</strong>
+              <span data-ar style="direction: rtl;">الرياض - حي الدريهمية</span>
+              <span data-en>Riyadh - Al-Duraihimiyah District</span>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong data-ar>ساعات العمل</strong>
+              <strong data-en>Working Hours</strong>
+              <span data-ar style="direction: rtl;">الأحد - الخميس: 9 ص - 6 م</span>
+              <span data-en>Sun - Thu: 9 AM - 6 PM</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="contact-form">
+        <h3 data-ar>أرسل لنا رسالة</h3>
+        <h3 data-en>Send Us a Message</h3>
+        <p data-ar>املأ النموذج وسنتواصل معك خلال 24 ساعة.</p>
+        <p data-en>Fill the form and we'll contact you within 24 hours.</p>
+
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-ar>الاسم الكامل *</label>
+              <label data-en>Full Name *</label>
+              <input type="text" name="name" required />
+            </div>
+            <div class="form-group">
+              <label data-ar>رقم الجوال *</label>
+              <label data-en>Phone *</label>
+              <input type="tel" name="phone" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-ar>البريد الإلكتروني *</label>
+            <label data-en>Email *</label>
+            <input type="email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label data-ar>نوع الخدمة المطلوبة *</label>
+            <label data-en>Service Type *</label>
+            <select name="service" required>
+              <option value="" data-ar>-- اختر الخدمة --</option>
+              <option value="" data-en>-- Select Service --</option>
+              <option data-ar>التطوير العقاري</option>
+              <option data-en>Real Estate Development</option>
+              <option data-ar>المقاولات العامة</option>
+              <option data-en>General Contracting</option>
+              <option data-ar>إدارة المشاريع</option>
+              <option data-en>Project Management</option>
+              <option data-ar>أخرى</option>
+              <option data-en>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-ar>تفاصيل المشروع</label>
+            <label data-en>Project Details</label>
+            <textarea name="message" data-ar-ph="اكتب تفاصيل مشروعك هنا..." data-en-ph="Write your project details here..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            <span data-ar>إرسال الطلب</span>
+            <span data-en>Submit Request</span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <span data-ar> تم إرسال طلبك بنجاح! سنتواصل معك قريباً.</span>
+            <span data-en> Your request has been sent successfully! We'll contact you soon.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo-cropped.jpg" alt="Creative Minds Logo" />
+        <p data-ar>عقول إبداعية المحدودة - شركة سعودية رائدة في التطوير العقاري والمقاولات العامة وإدارة المشاريع، نبني المستقبل برؤية استثنائية.</p>
+        <p data-en>Creative Minds Co. Ltd. - A leading Saudi company in real estate development, general contracting, and project management. Building the future with exceptional vision.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/966566662693" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-ar>روابط سريعة</h4>
+        <h4 data-en>Quick Links</h4>
+        <ul>
+          <li><a href="#home" data-ar>الرئيسية</a><a href="#home" data-en>Home</a></li>
+          <li><a href="#about" data-ar>من نحن</a><a href="#about" data-en>About Us</a></li>
+          <li><a href="#services" data-ar>خدماتنا</a><a href="#services" data-en>Services</a></li>
+          <li><a href="#why" data-ar>لماذا نحن</a><a href="#why" data-en>Why Us</a></li>
+          <li><a href="#contact" data-ar>تواصل معنا</a><a href="#contact" data-en>Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-ar>خدماتنا</h4>
+        <h4 data-en>Our Services</h4>
+        <ul>
+          <li><a href="#services" data-ar>التطوير العقاري</a><a href="#services" data-en>Real Estate Development</a></li>
+          <li><a href="#services" data-ar>المقاولات العامة</a><a href="#services" data-en>General Contracting</a></li>
+          <li><a href="#services" data-ar>إدارة المشاريع</a><a href="#services" data-en>Project Management</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-ar>تواصل معنا</h4>
+        <h4 data-en>Contact</h4>
+        <ul>
+          <li><i class="fas fa-phone"></i><a href="tel:+966566662693" style="direction:ltr; display:inline-block;">+966 56 666 2693</a></li>
+          <li><i class="fas fa-envelope"></i><a href="mailto:creative.minds.ksa030@gmail.com" style="font-size:12.5px;">creative.minds.ksa030@gmail.com</a></li>
+          <li><i class="fas fa-location-dot"></i><span data-ar>الرياض - الدريهمية</span><span data-en>Riyadh - Al-Duraihimiyah</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span data-ar>© 2026 شركة عقول إبداعية المحدودة. جميع الحقوق محفوظة.</span>
+      <span data-en>© 2026 Creative Minds Co. Ltd. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp floating button -->
+<a href="https://wa.me/966566662693" class="whatsapp-float" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+  function toggleLang() {
+    const body = document.body;
+    const btn = document.getElementById('langBtn');
+    if (body.classList.contains('lang-en')) {
+      body.classList.remove('lang-en');
+      body.setAttribute('dir', 'rtl');
+      body.setAttribute('lang', 'ar');
+      btn.textContent = 'EN';
+    } else {
+      body.classList.add('lang-en');
+      body.setAttribute('dir', 'ltr');
+      body.setAttribute('lang', 'en');
+      btn.textContent = 'عربي';
+    }
+    updatePlaceholders();
+  }
+
+  function updatePlaceholders() {
+    const isEn = document.body.classList.contains('lang-en');
+    document.querySelectorAll('[data-ar-ph], [data-en-ph]').forEach(el => {
+      const ph = isEn ? el.dataset.enPh : el.dataset.arPh;
+      if (ph) el.placeholder = ph;
+    });
+  }
+
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('show');
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    // For real production, hook this up to your backend or service like Formspree, EmailJS, etc.
+    document.getElementById('formSuccess').classList.add('show');
+    setTimeout(() => {
+      document.getElementById('contactForm').reset();
+      setTimeout(() => document.getElementById('formSuccess').classList.remove('show'), 4000);
+    }, 100);
+  }
+
+  // Initial setup
+  updatePlaceholders();
+
+  // Close mobile menu on link click
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('navLinks').classList.remove('show');
+    });
+  });
+
+  // Animate stats counter on scroll
+  const statNumbers = document.querySelectorAll('.stat-number');
+  const animateStats = () => {
+    statNumbers.forEach(el => {
+      const text = el.textContent;
+      const num = parseInt(text.replace(/\D/g, ''));
+      const prefix = text.startsWith('+') ? '+' : '';
+      const suffix = text.endsWith('%') ? '%' : '';
+      let current = 0;
+      const step = Math.ceil(num / 40);
+      const interval = setInterval(() => {
+        current += step;
+        if (current >= num) {
+          current = num;
+          clearInterval(interval);
+        }
+        el.textContent = prefix + current + suffix;
+      }, 30);
+    });
+  };
+  let statsAnimated = false;
+  const statsSection = document.querySelector('.stats');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !statsAnimated) {
+        statsAnimated = true;
+        animateStats();
+      }
+    });
+  }, { threshold: 0.3 });
+  observer.observe(statsSection);
+</script>
+
+</body>
+</html>
